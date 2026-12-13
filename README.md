@@ -29,7 +29,7 @@ Developed as the **Final Semester Project (UAS)** for the **Algorithms and Data 
 | 1 | **Kevin Ardyan Syah** | `263307046` | 1B |
 | 2 | **Rifqi Azka Fakhriyan** | `263307054` | 1B |
 
-* **Study Program:** D3 Information Technology — Department of Engineering, Politeknik Negeri Madiun (2026)
+* **Study Program:** D3 Information Technology - Department of Engineering, Politeknik Negeri Madiun (2026)
 * **Lecturer:** Tri Lestariningsih, S.Kom., M.Kom.
 
 ---
@@ -80,9 +80,9 @@ Developed as the **Final Semester Project (UAS)** for the **Algorithms and Data 
 * **Apache NetBeans** (or any Java IDE such as IntelliJ IDEA / Eclipse)
 
 ### Running the Application
-1. Clone this repository (replace `<your-username>` with your GitHub username):
+1. Clone this repository:
 
-       git clone https://github.com/<your-username>/warung-kopi-malam.git
+       git clone https://github.com/azkafakhriyanz/warung-kopi-malam.git
 
 2. Open the project folder in **Apache NetBeans**, or compile and run via terminal:
 
