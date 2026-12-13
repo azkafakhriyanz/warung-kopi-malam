@@ -8,7 +8,7 @@
 ![NetBeans](https://img.shields.io/badge/IDE-Apache_NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Course](https://img.shields.io/badge/Course-Algorithms_%26_Data_Structures-0F172A?style=for-the-badge)
 
-*A desktop simulation game built with Java Swing where every gameplay mechanic—from customer queues and drink layering to recipe lookup and supplier routing—is powered by fundamental Data Structures and Algorithms.*
+*A desktop simulation game built with Java Swing where every gameplay mechanic-from customer queues and drink layering to recipe lookup and supplier routing-is powered by fundamental Data Structures and Algorithms.*
 
 </div>
 
@@ -94,5 +94,5 @@ Developed as the **Final Semester Project (UAS)** for the **Algorithms and Data 
 ---
 
 <div align="center">
-<sub>Built with ☕ and Java Swing — Politeknik Negeri Madiun, 2026</sub>
+<sub>Built with ☕ and Java Swing - Politeknik Negeri Madiun, 2026</sub>
 </div>
